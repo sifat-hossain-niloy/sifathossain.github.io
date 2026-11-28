@@ -93,12 +93,15 @@ export const publications: Publication[] = [
 // - Registered Report: MSR 2027 Registered Reports, single-anonymous; venue may be named.
 // - Code or Test? (LLM4Code 2027) and CF-Live (FORGE 2027): double-anonymous, ICSE rules;
 //   titles may be public, but never say where they are under submission.
+// 2026-11-28 (Sifat): show each venue's standing without naming it (polyglot: CORE A; Code or
+//   Test?: workshop at a CORE A* conference; CF-Live: conference co-located with a CORE A*
+//   conference) and list the polyglot paper's co-authors (title still withheld).
 export const manuscripts: Publication[] = [
   {
     id: 'polyglot-2026',
     title: 'LLM agents for bugs that span two programming languages (title withheld during review)',
-    authors: 'Md Sifat Hossain, et al.',
-    venue: 'Under double-anonymous review since October 2026 · title withheld until January 2027',
+    authors: 'Md Sifat Hossain, Md. Fahim Arefin, Mia Mohammad Imran, Tarannum Shaila Zaman',
+    venue: 'Under double-anonymous review at a CORE A conference since October 2026 · title withheld until January 2027',
     venueShort: 'Polyglot debugging',
     year: 2026,
     status: 'submitted',
@@ -110,7 +113,7 @@ export const manuscripts: Publication[] = [
     title:
       'Do Explicit Architecture Decisions Help LLMs Keep Cross-Language Interface Contracts Consistent? A Registered Report',
     authors: 'Md Sifat Hossain, Rick Kazman',
-    venue: 'Stage 1 Registered Report, MSR 2027 Registered Reports Track · submitted November 2026',
+    venue: 'Stage 1 Registered Report, MSR 2027 Registered Reports Track (CORE A) · submitted November 2026',
     venueShort: 'MSR 2027 Registered Report',
     year: 2026,
     status: 'submitted',
@@ -122,7 +125,7 @@ export const manuscripts: Publication[] = [
     title:
       'Code or Test? A Pre-registered Study of Which Artifact Language Models Side With When a Unit Test Fails',
     authors: 'Md Sifat Hossain, Nafiul Hasan, Md. Fahim Arefin, Tarannum Shaila Zaman',
-    venue: 'Manuscript submitted, November 2026',
+    venue: 'Submitted to a workshop at a CORE A* conference, November 2026',
     venueShort: 'Pre-registered study',
     year: 2026,
     status: 'submitted',
@@ -133,7 +136,7 @@ export const manuscripts: Publication[] = [
     id: 'cf-live-2026',
     title: 'CF-Live: What Gates Catch in a Post-Cutoff Competitive Programming Benchmark',
     authors: 'Md Sifat Hossain, Md. Fahim Arefin, Tarannum Shaila Zaman',
-    venue: 'Benchmarking paper · manuscript submitted, November 2026',
+    venue: 'Benchmarking paper · submitted to a conference co-located with a CORE A* conference, November 2026',
     venueShort: 'Benchmark paper',
     year: 2026,
     status: 'submitted',
