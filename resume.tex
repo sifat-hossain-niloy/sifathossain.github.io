@@ -15,7 +15,7 @@
 \usepackage{graphicx}
 \usepackage{mwe}
 \usepackage{wrapfig}
-\input{glyphtounicode}
+\ifdefined\pdfgentounicode\input{glyphtounicode}\fi
 \usepackage{lmodern}
 
 \pagestyle{fancy}
@@ -27,8 +27,8 @@
 \addtolength{\oddsidemargin}{-0.8in}
 \addtolength{\evensidemargin}{-0.6in}
 \addtolength{\textwidth}{1.4in}
-\addtolength{\topmargin}{-0.7in}
-\addtolength{\textheight}{1.6in}
+\addtolength{\topmargin}{-0.75in}
+\addtolength{\textheight}{1.75in}
 
 \urlstyle{same}
 \raggedbottom
@@ -39,7 +39,7 @@
   \vspace{-8pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
 
-\pdfgentounicode=1
+\ifdefined\pdfgentounicode\pdfgentounicode=1\fi
 
 %-------------------------------------------%
 %          CUSTOM COMMANDS                  %
@@ -48,7 +48,7 @@
 \newcommand{\seticon}[1]{{\csname #1\endcsname}}
 
 \newcommand{\resumeItem}[1]{
-  \item\small{#1\vspace{-2pt}}
+  \item\small{#1\vspace{-3pt}}
 }
 
 \newcommand{\resumeSubheading}[4]{
@@ -119,18 +119,19 @@ AI Alignment and Reinforcement Learning from Human Feedback (RLHF)
     \resumeItemListEnd
 \resumeSubHeadingListEnd
 
+
 %-----------PUBLICATIONS-----------%
 \section{Publications}
-\begin{enumerate}[leftmargin=0.35in, label={[\arabic*]}, itemsep=6pt]
+\begin{enumerate}[leftmargin=0.35in, label={[\arabic*]}, itemsep=3pt]
 
     \item[{[J1]}] Anika Tabassum$^*$, \textbf{Md Sifat Hossain}$^*$, Md.~Fahim Arefin, Tariqul Islam, and Tarannum Shaila Zaman.
     \newline
     ``\href{https://dl.acm.org/doi/10.1145/3820891}{A-ProS: Towards Reliable Autonomous Programming Through Multi-Model Feedback}.''
     \newline
-    \textit{ACM Transactions on Software Engineering and Methodology} (\textbf{TOSEM}), 2026.
+    \textit{ACM Transactions on Software Engineering and Methodology} (\textbf{TOSEM}), Vol.~35, No.~11, Article~357, pp.~1--40, November 2026.
     \newline
     {\small \href{https://dl.acm.org/doi/10.1145/3820891}{\texttt{DOI: 10.1145/3820891}} $\cdot$
-    \href{https://arxiv.org/abs/2605.18073}{\texttt{[PDF]}} $\cdot$
+    \href{https://dl.acm.org/doi/epdf/10.1145/3820891}{\texttt{[PDF]}} $\cdot$
     \href{https://sifat-hossain-niloy.github.io/A-Pros/}{\texttt{[Project Page]}} $\cdot$
     \href{https://github.com/sifat-hossain-niloy/A-Pros}{\texttt{[Code]}}}
     \newline
@@ -149,6 +150,13 @@ AI Alignment and Reinforcement Learning from Human Feedback (RLHF)
     \newline
     {\small Novel evaluation framework benchmarking five state-of-the-art LLMs on 166 ICPC World Finals problems (2011--2024), revealing that o1 models significantly outperform general-purpose models due to chain-of-thought reasoning and iterative refinement capabilities.}
 
+    \item[{[M1]}] \textbf{Md Sifat Hossain} et al. Manuscript on LLM agents for bugs that span two programming languages (Java+TypeScript, Python+Go). Under double-anonymous review since October 2026; title withheld until January 2027.
+
+    \item[{[M2]}] \textbf{Md Sifat Hossain} and Rick Kazman. ``Do Explicit Architecture Decisions Help LLMs Keep Cross-Language Interface Contracts Consistent? A Registered Report.'' Stage~1 Registered Report, \textbf{MSR 2027 Registered Reports Track}. Manuscript submitted, November 2026.
+
+    \item[{[M3]}] \textbf{Md Sifat Hossain}, Nafiul Hasan, Md.~Fahim Arefin, and Tarannum Shaila Zaman. ``Code or Test? A Pre-registered Study of Which Artifact Language Models Side With When a Unit Test Fails.'' Manuscript submitted, November 2026.
+
+    \item[{[M4]}] \textbf{Md Sifat Hossain}, Md.~Fahim Arefin, and Tarannum Shaila Zaman. ``CF-Live: What Gates Catch in a Post-Cutoff Competitive Programming Benchmark.'' Manuscript submitted, November 2026.
 
 \end{enumerate}
 
@@ -157,38 +165,27 @@ AI Alignment and Reinforcement Learning from Human Feedback (RLHF)
 \resumeSubHeadingListStart
 
     \resumeSubheading
+    {Remote Research Intern}{September 2024 -- Present}
+    {RISE Lab (Reliable and Intelligent Software Engineering), UMBC}{Remote}
+    \resumeItemListStart
+        \resumeItem{\textbf{Supervisor:} Tarannum Shaila Zaman (Assistant Professor, Dept.\ of Information Systems, UMBC).}
+        \resumeItem{\textbf{Polyglot debugging:} developed LLM agents that find and fix bugs spanning Java+TypeScript and Python+Go code, built on a corpus of cross-language bug fixes mined from 100+ GitHub repositories and a SCIP-based cross-language navigation graph (${\sim}$90\% precision). Paper under review ([M1]).}
+        \resumeItem{Also contributed to LLM-ProS and A-ProS.}
+    \resumeItemListEnd
+
+    \resumeSubheading
     {Research Assistant}{August 2023 -- Present}
     {Data Mining Research Lab, Dept.\ of CSE, University of Dhaka}{}
     \resumeItemListStart
-        \resumeItem{\textbf{Supervisors:} Md.~Fahim Arefin (Assistant Professor, University of Dhaka); Tarannum Shaila Zaman (UMBC).}
+        \resumeItem{\textbf{Supervisor:} Md.~Fahim Arefin (Assistant Professor, University of Dhaka).}
         \resumeItem{\textbf{LLM-ProS} (\textbf{ICSE 2025}, LLM4Code): built a benchmark of 166 ICPC World Finals problems (2011--2024) with automated Codeforces Gym submission, and compared five state-of-the-art LLMs on correctness, resource use, and reasoning.}
         \resumeItem{\textbf{A-ProS} (\textbf{ACM TOSEM 2026}): extended it into a multi-model agentic framework that separates solution generation from debugging feedback; built the orchestration pipeline, Codeforces browser automation, and verdict logging, and ran ablations on persistent vs.\ stateless context and critic calibration (ECE).}
         \resumeItem{\textbf{Thesis:} a test-driven pipeline pairing OpenAI o3-mini with specialist LLMs (DeepSeek, Qwen) to diagnose and fix code.}
-        \resumeItem{\textbf{Polyglot debugging:} developed an agentic approach to cross-language bug localization and repair in Java+TypeScript and Python+Go repositories, built on a corpus of cross-language bug fixes mined from 100+ GitHub repositories and a SCIP-based cross-language navigation graph (${\sim}$90\% precision). Paper under review at a top-tier software engineering conference.}
-    \resumeItemListEnd
-
-    \resumeSubheading
-    {Competitive Coder Expert \& Software Engineer}{June 2025 -- Present}
-    {micro1}{Remote}
-    \resumeItemListStart
-        \resumeItem{Authored and reviewed 100+ competitive-programming tasks end-to-end (statements, editorials, reference solutions, JSON test suites validated against brute-force oracles in sandboxed Docker verifiers), calibrated to defeat frontier models (avg@8 $\le$ 0.4) with embedding-similarity originality gates.}
-        \resumeItem{Completed 100+ frontend engineering evaluation tasks for a top AI lab at 94.8\% accuracy, running frontier models against real repositories and validating rendered output.}
-        \resumeItem{Authored 80+ containerized, terminal-based RL environments with hidden automated verifiers, grounded in real-world operational and regulatory workflows, with difficulty calibrated against frontier-model pass rates; consistently ranked \#1 on the contributor leaderboard for accuracy and throughput.}
-        \resumeItem{Built long-horizon cloud-infrastructure RL environments where an agent deploys, repairs and tears down a multi-service system with Terraform/OpenTofu, scored on the live system, faults and cleanup.}
-    \resumeItemListEnd
-
-    \resumeSubheading
-    {RLHF Data Researcher \& Pod Lead}{July 2025 -- Present}
-    {Turing Enterprises Inc.}{Remote}
-    \resumeItemListStart
-        \resumeItem{Contributed to \textbf{Reinforcement Learning from Human Feedback (RLHF)} data creation initiatives supporting large-scale AI model alignment research, focusing on dataset quality, consistency, and annotation methodology for code and reasoning tasks.}
-        \resumeItem{Led a team of 10, establishing quality control protocols that ensured annotation reliability across diverse task domains.}
-        \resumeItem{Coordinated cross-functional team activities and maintained consistency standards critical to downstream model training, directly supporting AI alignment objectives.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
 
-%-----------RESEARCH PROJECTS-----------%
+%-----------RESEARCH SOFTWARE-----------%
 \section{Research Software \& Artifacts}
 \resumeSubHeadingListStart
 
@@ -203,12 +200,6 @@ AI Alignment and Reinforcement Learning from Human Feedback (RLHF)
     {TikTok Scraper \normalfont{$\cdot$ \href{https://github.com/sifat-hossain-niloy/Tiktok-Scraper}{\texttt{[Code]}}}}{Python, Selenium, Requests, BeautifulSoup, SQLite3}
     \resumeItemListStart
         \resumeItem{Engineered a scraper extracting video descriptions and author metadata for specified keywords and tags, enabling structured analysis across 5000+ videos. Same scraping architecture later reused in the LLM benchmark pipeline.}
-    \resumeItemListEnd
-
-    \resumeProjectSubheading
-    {CF-Live \normalfont{$\cdot$ \href{https://github.com/sifat-hossain-niloy/cp-live-benchmark}{\texttt{[Code]}}}}{Python, Docker, Codeforces}
-    \resumeItemListStart
-        \resumeItem{Contamination-resistant Codeforces evaluation infrastructure for LLMs: newly released problems, reviewed private tests, sandboxed Docker execution, and a static public leaderboard (infrastructure preview; no model scores published yet).}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -226,10 +217,21 @@ AI Alignment and Reinforcement Learning from Human Feedback (RLHF)
     \resumeItemListEnd
 
     \resumeSubheading
-    {Zeroxa DT}{March 2023 -- June 2024}
-    {Software Engineer (Part-time)}{Remote, London, UK}
+    {micro1}{July 2026 -- Present}
+    {Competitive Coder Expert \& Software Engineer}{Remote}
     \resumeItemListStart
-        \resumeItem{Built and deployed scalable web applications using React.js and FastAPI; architected CI/CD pipelines with automated testing on AWS (EC2, S3, RDS).}
+        \resumeItem{Authored and reviewed 100+ competitive-programming tasks end-to-end (statements, editorials, reference solutions, test suites validated against brute-force oracles in sandboxed Docker verifiers), calibrated to defeat frontier models (avg@8 $\le$ 0.4); also completed 100+ frontend evaluation tasks for a top AI lab at 94.8\% accuracy.}
+        \resumeItem{Authored 80+ containerized, terminal-based RL environments with hidden automated verifiers, including long-horizon cloud-infrastructure tasks where an agent deploys, repairs and tears down a multi-service system with Terraform/OpenTofu, scored on the live system; difficulty calibrated against frontier-model pass rates.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Turing Enterprises Inc.}{July 2025 -- Present}
+    {RLHF Data Researcher \& Pod Lead}{Remote}
+    \resumeItemListStart
+        \resumeItem{Contributed to \textbf{Reinforcement Learning from Human Feedback (RLHF)} data creation for large-scale AI model alignment, focusing on dataset quality, consistency, and annotation methodology for code and reasoning tasks.}
+        \resumeItem{\textbf{Benchmark project for a frontier AI lab:} authored and calibrated 49 containerized agentic-evaluation tasks, pairing realistic multi-file workspaces with deterministic verifiers (15--80 assertions each), tuned to a 25--75\% pass band across four-rollout batteries.}
+        \resumeItem{Fixed systemic defects in the team's validation tooling and packaging standards; wrote 9 standards documents and a ${\sim}$490-line Python validation gate that checked all 49 task packages for integrity defects before delivery.}
+        \resumeItem{Led a team of 10 as pod lead, setting quality-control protocols and consistency standards that kept annotation reliable across task domains for downstream model training.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -237,7 +239,7 @@ AI Alignment and Reinforcement Learning from Human Feedback (RLHF)
 %-----------HONORS & AWARDS-----------%
 \section{Honors \& Awards}
 \resumeSubHeadingListStart
-    \resumeItemListStart
+    \item\resumeItemListStart
         \resumeItem{\textbf{Zelf Hackathon 2.0} -- Honorable Mention, Scraping Engineer track.}
         \resumeItem{\textbf{ICPC Dhaka Regional Onsite} -- Top-35 of 220+ teams (2023); Top-49 of 309 teams (2024).}
         \resumeItem{\textbf{BUET Inter-University Programming Contest 2023} -- 5th place among 102 university teams.}
@@ -267,7 +269,7 @@ AI Alignment and Reinforcement Learning from Human Feedback (RLHF)
 %-----------SERVICE & LEADERSHIP-----------%
 \section{Service \& Leadership}
 \resumeSubHeadingListStart
-    \resumeItemListStart
+    \item\resumeItemListStart
         \resumeItem{\textbf{Vice-President, ICT and Graphics}, Notre Dame English Club, Notre Dame College, Dhaka. \newline Organized the 6th National English Carnival (10,000+ participants, 30+ events); previously co-ordinated the 5th edition (5,000+ participants). Led judge coordination, external communications, and sponsorship outreach.}
         \resumeItem{\textbf{Debater}, Gregorian Debating Club. Participated in school-level debate competitions.}
     \resumeItemListEnd
@@ -278,7 +280,7 @@ AI Alignment and Reinforcement Learning from Human Feedback (RLHF)
 \resumeSubHeadingListStart
 
     \resumeProjectSubheading
-    {Poray Kemon \normalfont{$\cdot$ \href{https://github.com/sifat-hossain-niloy/poray-kemon}{\texttt{[Code]}}}}{Next.js, TypeScript, PostgreSQL, Prisma, Redis}
+    {Poray Kemon \normalfont{$\cdot$ \href{https://github.com/sifat-hossain-niloy/poray-kemon}{\texttt{[Code]}} $\cdot$ \href{https://poraykemon.com}{\texttt{[Website]}}}}{Next.js, TypeScript, PostgreSQL, Prisma, Redis}
     \resumeItemListStart
         \resumeItem{Anonymous professor and course review platform for Bangladeshi universities: sign-in gates reviews, but the reviews table stores no user ID, so authorship cannot be joined back. 161-university catalog, moderation roles, automated tests.}
     \resumeItemListEnd
@@ -313,14 +315,14 @@ Assistant Professor, Dept.\ of CSE, University of Dhaka \\
 \end{minipage}\hfill
 \begin{minipage}[t]{0.49\textwidth}
 \textbf{Tarannum Shaila Zaman} \hfill \href{mailto:zamant@umbc.edu}{\texttt{zamant@umbc.edu}} \\
-Associate Professor, Dept.\ of Information Systems, UMBC \\
-\textit{Research collaborator on LLM-ProS and A-ProS.}
+Assistant Professor, Dept.\ of Information Systems, UMBC \\
+\textit{RISE Lab supervisor; collaborator on LLM-ProS and A-ProS.}
 \end{minipage}
 
 \vspace{4pt}
 \noindent\begin{minipage}[t]{0.49\textwidth}
-\textbf{Tariqul Islam} \\
-University of Maryland, Baltimore County (UMBC) \\
+\textbf{Md Tariqul Islam} \hfill \href{mailto:mtislam@umbc.edu}{\texttt{mtislam@umbc.edu}} \\
+Assistant Professor, Dept.\ of Information Systems, UMBC \\
 \textit{Co-author of A-ProS.}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.49\textwidth}
