@@ -45,13 +45,29 @@ export const research: Role[] = [
       '**Thesis:** a test-driven pipeline pairing **OpenAI o3-mini** with specialist LLMs (**DeepSeek, Qwen**) to diagnose and fix code.',
     ],
   },
+];
+
+export const industry: Role[] = [
+  {
+    org: 'Therap BD Ltd',
+    title: 'Software Engineer',
+    location: 'Dhaka, Bangladesh',
+    start: 'Apr 2025',
+    end: 'Present',
+    kind: 'industry',
+    bullets: [
+      'Build and maintain features for Therap’s **EHR SaaS platform**, used across **50 US states**.',
+      'Stack: **Java, Spring, Hibernate, JSP, Oracle DB**, with a focus on correctness and reliability under **HIPAA** compliance.',
+      'Build and containerize full-stack modules with **React** and **Docker**, deployed on **WebLogic Server**.',
+    ],
+  },
   {
     org: 'micro1',
     title: 'Competitive Coder Expert & Software Engineer',
     location: 'Remote',
-    start: 'Jun 2025',
+    start: 'Jul 2026',
     end: 'Present',
-    kind: 'research',
+    kind: 'industry',
     bullets: [
       'Authored and reviewed **100+ competitive-programming tasks** end-to-end: statements, editorials, reference solutions, and test suites.',
       'Validated tests against **brute-force oracles** in sandboxed Docker verifiers; calibrated tasks to **defeat frontier models** (avg@8 ≤ 0.4).',
@@ -67,7 +83,7 @@ export const research: Role[] = [
     location: 'Remote',
     start: 'Jul 2025',
     end: 'Present',
-    kind: 'research',
+    kind: 'industry',
     bullets: [
       'Created **RLHF data** for large-scale AI model alignment, focused on **code and reasoning tasks**.',
       'Owned dataset quality, consistency, and annotation methodology.',
@@ -75,22 +91,6 @@ export const research: Role[] = [
       '**Benchmark project for a frontier AI lab:** authored and calibrated **49 containerized agentic-evaluation tasks**, pairing realistic multi-file workspaces with deterministic verifiers (**15-80 assertions** each).',
       'Tuned task difficulty to a **25-75% pass band** across four-rollout batteries.',
       'Wrote **9 standards documents** and a **~490-line Python validation gate** that checked all 49 task packages for integrity defects before delivery.',
-    ],
-  },
-];
-
-export const industry: Role[] = [
-  {
-    org: 'Therap BD Ltd',
-    title: 'Software Engineer',
-    location: 'Dhaka, Bangladesh',
-    start: 'Apr 2025',
-    end: 'Present',
-    kind: 'industry',
-    bullets: [
-      'Build and maintain features for Therap’s **EHR SaaS platform**, used across **50 US states**.',
-      'Stack: **Java, Spring, Hibernate, JSP, Oracle DB**, with a focus on correctness and reliability under **HIPAA** compliance.',
-      'Build and containerize full-stack modules with **React** and **Docker**, deployed on **WebLogic Server**.',
     ],
   },
   {
