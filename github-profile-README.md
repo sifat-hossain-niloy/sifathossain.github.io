@@ -133,7 +133,7 @@ Extracts video metadata for specified keywords across 5,000+ videos. Selenium + 
 
 | Paper | Venue | Links |
 |---|---|---|
-| **A-ProS: Towards Reliable Autonomous Programming Through Multi-Model Feedback** (\*equal contribution) | **ACM TOSEM 2026** | [![arXiv](https://img.shields.io/badge/arXiv-2605.18073-B31B1B?style=flat-square)](https://arxiv.org/abs/2605.18073) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/sifat-hossain-niloy/A-Pros) |
+| **A-ProS: Towards Reliable Autonomous Programming Through Multi-Model Feedback** (\*equal contribution) | **ACM TOSEM 2026** · **ICSE 2027 Journal-First** | [![arXiv](https://img.shields.io/badge/arXiv-2605.18073-B31B1B?style=flat-square)](https://arxiv.org/abs/2605.18073) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/sifat-hossain-niloy/A-Pros) |
 | **LLM-ProS: Analyzing LLMs' Performance in Competitive Problem Solving** | **ICSE 2025** | [![arXiv](https://img.shields.io/badge/arXiv-2502.04355-B31B1B?style=flat-square)](https://arxiv.org/abs/2502.04355) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/sifat-hossain-niloy/Hybrid-Feedback-Loop---LLM) |
 
 ---

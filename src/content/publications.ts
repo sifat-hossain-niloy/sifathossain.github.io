@@ -22,8 +22,8 @@ export const publications: Publication[] = [
     authors:
       'Anika Tabassum*, Md Sifat Hossain*, Md. Fahim Arefin, Tariqul Islam, Tarannum Shaila Zaman',
     venue:
-      'ACM Transactions on Software Engineering and Methodology (TOSEM), 2026',
-    venueShort: 'TOSEM 2026',
+      'ACM Transactions on Software Engineering and Methodology (TOSEM), 2026 · Accepted to the Journal-First Track of ICSE 2027 (Dublin)',
+    venueShort: 'TOSEM 2026 · ICSE 2027 Journal-First',
     year: 2026,
     status: 'published',
     note: '* Equal contribution',

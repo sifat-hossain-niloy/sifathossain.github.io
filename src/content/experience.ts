@@ -39,7 +39,7 @@ export const research: Role[] = [
     bullets: [
       '**LLM-ProS** · **ICSE 2025** (LLM4Code): benchmark of **166 ICPC World Finals problems** (2011-2024) with automated Codeforces Gym submission.',
       'Compared **five state-of-the-art LLMs** on correctness, resource use, and reasoning.',
-      '**A-ProS** · **ACM TOSEM 2026**: a multi-model agentic framework that separates solution generation from debugging feedback.',
+      '**A-ProS** · **ACM TOSEM 2026** · **ICSE 2027 Journal-First**: a multi-model agentic framework that separates solution generation from debugging feedback.',
       'Built the **orchestration pipeline**, Codeforces browser automation, and verdict logging.',
       'Ran ablations on **persistent vs. stateless context** and **critic calibration (ECE)**.',
       '**Thesis:** a test-driven pipeline pairing **OpenAI o3-mini** with specialist LLMs (**DeepSeek, Qwen**) to diagnose and fix code.',

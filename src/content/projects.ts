@@ -28,7 +28,7 @@ export const projects: Project[] = [
     kind: 'research',
     link: 'https://github.com/sifat-hossain-niloy/A-Pros',
     description:
-      'Reference implementation of A-ProS (TOSEM 2026) - an autonomous agentic framework separating solution generation (GPT-4 / GPT-5) from specialized debugging feedback (DeepSeek-R1, Llama-3.3, Codestral) under a 2×3 factorial design. Persistent multi-model feedback loops achieve 2.2-2.3× greater gains than stateless baselines on 367 ICPC and Codeforces problems.',
+      'Reference implementation of A-ProS (TOSEM 2026; ICSE 2027 Journal-First) - an autonomous agentic framework separating solution generation (GPT-4 / GPT-5) from specialized debugging feedback (DeepSeek-R1, Llama-3.3, Codestral) under a 2×3 factorial design. Persistent multi-model feedback loops achieve 2.2-2.3× greater gains than stateless baselines on 367 ICPC and Codeforces problems.',
   },
   {
     name: 'Hybrid Feedback Loop - LLM Benchmark Pipeline',
